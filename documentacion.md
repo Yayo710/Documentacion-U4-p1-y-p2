@@ -158,3 +158,64 @@ Ese bloque de comandos crea una rama nueva, modifica el archivo README.md, guard
 ## Paso 5. Recuperar tu borrador
 
 ![paso 5](<./img/Imagen%20pegada%20(23).png>)
+
+## seccion B. Provocar y resolver un conflicto de fusión
+
+### paso 1. Crear dos ramas que parten del mismo punto.
+
+Entrar a la rama _master_, crear una nueva rama llamada _version-a_ y entrar en ella
+![paso 5](<./img/Imagen%20pegada%20(24).png>)
+
+Editar la primera línea de `pendientes.md`
+![paso 5](<./img/Imagen%20pegada%20(25).png>)
+
+Ahora la otra rama, también desde master:
+![paso 5](<./img/Imagen%20pegada%20(26).png>)
+
+### paso 2. Fusionar una rama sin problema.
+
+![paso 5](<./img/Imagen%20pegada%20(27).png>)
+
+### paso 3. Fusionar la segunda rama de conflicto.
+
+![paso 5](<./img/Imagen%20pegada%20(28).png>)
+
+### paso 4. Entender las marcas del conflicto.
+
+![paso 5](<./img/Imagen%20pegada%20(29).png>)
+
+### paso 5. Resolver.
+
+![paso 5](<./img/Imagen%20pegada%20(30).png>)
+
+### paso 6. Funalizar la fusión
+
+![paso 5](<./img/Imagen%20pegada%20(31).png>)
+![paso 5](<./img/Imagen%20pegada%20(32).png>)
+
+## Parte C.
+
+### paso 1.
+
+![paso 5](<./img/Imagen%20pegada%20(33).png>)
+
+### paso 2.
+
+![paso 5](<./img/Imagen%20pegada%20(34).png>)
+
+### paso 3.
+
+![paso 5](<./img/Imagen%20pegada%20(35).png>)
+
+### paso 4.
+
+![paso 5](<./img/Imagen%20pegada%20(36).png>)
+
+### paso 5.
+
+![paso 5](<./img/Imagen%20pegada%20(37).png>)
+
+### paso 6.
+
+![paso 5](<./img/Imagen%20pegada%20(38).png>)
+![paso 5](<./img/Imagen%20pegada%20(39).png>)
