@@ -218,4 +218,25 @@ Ahora la otra rama, también desde master:
 ### paso 6.
 
 ![paso 5](<./img/Imagen%20pegada%20(38).png>)
+
+## Parte D
+
+### paso 1
+
 ![paso 5](<./img/Imagen%20pegada%20(39).png>)
+
+### paso 2
+
+![paso 5](<./img/Imagen%20pegada%20(40).png>)
+
+### paso 3
+
+![paso 5](<./img/Imagen%20pegada%20(41).png>)
+
+### paso 4
+
+![paso 5](<./img/Imagen%20pegada%20(42).png>)
+
+## Parte E
+
+![paso 5](<./img/Imagen%20pegada%20(43).png>)
